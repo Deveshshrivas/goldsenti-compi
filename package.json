@@ -1,0 +1,16 @@
+{
+  "name": "goldsenti-dashboard-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Independent dashboard applications - each runs separately on its own VPS",
+  "scripts": {
+    "dev:resort": "npm --prefix resort-dashboard run dev",
+    "dev:gold": "npm --prefix gold-compi-dashboard run dev",
+    "dev:sentiment": "npm --prefix gold-sentiment-dashboard run dev",
+    "dev:report": "npm --prefix report-dashboard run dev",
+    "build:resort": "npm --prefix resort-dashboard run build",
+    "build:gold": "npm --prefix gold-compi-dashboard run build",
+    "build:sentiment": "npm --prefix gold-sentiment-dashboard run build",
+    "build:report": "npm --prefix report-dashboard run build"
+  }
+}
